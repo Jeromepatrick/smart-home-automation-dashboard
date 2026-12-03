@@ -1,0 +1,12 @@
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.log.*
+.storage/
+.cloud/
+.google.token
+secrets.yaml
+tts/
+deps/
+__pycache__/
